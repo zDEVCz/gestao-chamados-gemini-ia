@@ -1,0 +1,9 @@
+# Chaves e variáveis de ambiente (NUNCA subir)
+.env
+
+# Banco de dados local (opcional, suba apenas se quiser dados de exemplo)
+*.db
+
+# Cache do Python e do Streamlit
+__pycache__/
+.streamlit/
